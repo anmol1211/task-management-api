@@ -34,6 +34,7 @@ dotnet --version
 ###  Run from Terminal
 
 ```sh
+dotnet restore
 dotnet build
 dotnet run --project TaskApi_1511
 http://localhost:5263
