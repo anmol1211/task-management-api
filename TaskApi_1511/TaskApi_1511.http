@@ -1,0 +1,6 @@
+@TaskApi_1511_HostAddress = http://localhost:5263
+
+GET {{TaskApi_1511_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
